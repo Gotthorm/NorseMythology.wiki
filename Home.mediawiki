@@ -11,7 +11,7 @@ Updated 8/24/2016:
 # Continue work on terrain engine  
 
 ==Updates== 
-8/24/2016:  
+8/24/2016:
 * Added per line color support to the console output.  
 
 8/23/2016:  
