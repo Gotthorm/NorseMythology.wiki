@@ -7,6 +7,8 @@ Updated 8/23/2016:
 * Add color support to the console  
 * Find the console's vertical wrapping bug  
 * Add command line functionality  
+3. Integrate shader support  
+4. Continue work on terrain engine  
 
 ## Updates  
 8/23/2016:  
