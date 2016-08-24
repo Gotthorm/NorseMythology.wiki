@@ -7,6 +7,7 @@ Updated 8/24/2016:
 ## Find the console's vertical wrapping bug
 ## Refactor the text2d placement functionality
 ## Add command line functionality
+## Add scrollable history support
 # Integrate shader support  
 # Continue work on terrain engine  
 
