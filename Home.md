@@ -4,9 +4,9 @@
 Updated 8/23/2016:  
 1. Document existing code with Doxygen  
 2. Continue development of Nidavellir 
-   2a) Add color support to the console  
-   2b) Find the console's vertical wrapping bug  
-   2c) Add command line functionality  
+* Add color support to the console  
+* Find the console's vertical wrapping bug  
+* Add command line functionality  
 
 ## Updates  
 8/23/2016:  
