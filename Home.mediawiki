@@ -1,16 +1,19 @@
 =Welcome to the Norse Mythology wiki!=
 
 ==Task List== 
-Updated 8/23/2016:  
+Updated 8/24/2016:  
 # Document existing code with Doxygen  
 # Continue development of Nidavellir 
-## Add color support to the console
 ## Find the console's vertical wrapping bug
+## Refactor the text2d placement functionality
 ## Add command line functionality
 # Integrate shader support  
 # Continue work on terrain engine  
 
 ==Updates== 
+8/24/2016:  
+* Added per line color support to the console output.  
+
 8/23/2016:  
 * Completed support for the Console class to properly handle both font scaling and dynamic window sizes.  
 
