@@ -12,6 +12,9 @@ Updated 8/24/2016:
 # Continue work on terrain engine  
 
 ==Updates== 
+8/28/2016:
+* Completed initial work for a command line parser.  Typed text will now appear at the bottom of the console window.
+
 8/27/2016:
 * Completed initial support for scrolling through the console's cache history.  
 
