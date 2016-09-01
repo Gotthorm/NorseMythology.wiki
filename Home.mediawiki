@@ -1,7 +1,7 @@
 =Welcome to the Norse Mythology wiki!=
 
 ==Task List== 
-Updated 8/31/2016:  
+Updated 9/1/2016:  
 # Document existing code with Doxygen  
 # Continue development of Nidavellir 
 ## Find the console's vertical wrapping bug
@@ -10,6 +10,7 @@ Updated 8/31/2016:
 ### Add command history
 ### Add auto completion for commands
 ## Improve scrollable history support
+## Add support for real fonts?
 # Integrate shader support  
 # Continue work on terrain engine  
 
