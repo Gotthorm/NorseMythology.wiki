@@ -1,7 +1,7 @@
 =Welcome to the Norse Mythology wiki!=
 
 ==Task List== 
-Updated 9/1/2016:  
+Updated 4/30/2017:  
 # Complete basic lighting support
 # Refactor Loki and Volstagg to not use shaders. The goal is to complete a more rounded feature set before jumping into the deep end of shaders.
 # Document existing code with Doxygen  
