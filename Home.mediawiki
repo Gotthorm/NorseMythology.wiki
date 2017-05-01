@@ -2,8 +2,10 @@
 
 ==Task List== 
 Updated 9/1/2016:  
+# Complete basic lighting support
+# Refactor Loki and Volstagg to not use shaders. The goal is to complete a more rounded feature set before jumping into the deep end of shaders.
 # Document existing code with Doxygen  
-# Continue development of Nidavellir 
+# Continue development of Nidavellir.  Once the console window is readded and functional, we will consider this project at 0.1 status.
 ## Find the console's vertical wrapping bug
 ## Refactor the text2d placement functionality
 ## Improve command line functionality
@@ -11,10 +13,12 @@ Updated 9/1/2016:
 ### Add auto completion for commands
 ## Improve scrollable history support
 ## Add support for real fonts?
-# Integrate shader support  
-# Continue work on terrain engine  
+# Integrate shader support   
 
 ==Updates== 
+4/30/2017:
+* Warm reboot of project.  Main focus has been to separate functionality into different DLL's and to expose abstract interfaces that can hide implementation details, like OpenGL.  Still mostly broken.
+
 8/31/2016:
 * Added support for console commands.
 
