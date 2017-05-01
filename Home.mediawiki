@@ -2,10 +2,11 @@
 
 ==Task List== 
 Updated 4/30/2017:  
-# Complete the 0.1 Alpha status
+# Version 0.1
 ## Complete basic lighting support
 ## Refactor Loki and Volstagg to not use shaders. The goal is to complete a more rounded feature set before jumping into the deep end of shaders.
 ## Document existing code with Doxygen  
+## Clean up the module interfaces
 ## Reintegrate the Nidavellir project.  
 ### Find the console's vertical wrapping bug
 ### Refactor the text2d placement functionality
@@ -14,6 +15,12 @@ Updated 4/30/2017:
 #### Add auto completion for commands
 ### Improve scrollable history support
 ### Add support for real fonts?  
+# Version 0.2
+## Generate larger terrains
+## Create a LOD system for the terrain
+## Create a streaming system for terrain data
+# Version 0.3
+## Create a procedural foliage system
 
 ==Updates== 
 4/30/2017:
