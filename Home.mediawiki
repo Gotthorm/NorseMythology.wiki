@@ -2,18 +2,18 @@
 
 ==Task List== 
 Updated 4/30/2017:  
-# Complete basic lighting support
-# Refactor Loki and Volstagg to not use shaders. The goal is to complete a more rounded feature set before jumping into the deep end of shaders.
-# Document existing code with Doxygen  
-# Continue development of Nidavellir.  Once the console window is readded and functional, we will consider this project at 0.1 status.
-## Find the console's vertical wrapping bug
-## Refactor the text2d placement functionality
-## Improve command line functionality
-### Add command history
-### Add auto completion for commands
-## Improve scrollable history support
-## Add support for real fonts?
-# Integrate shader support   
+# Complete the 0.1 Alpha status
+## Complete basic lighting support
+## Refactor Loki and Volstagg to not use shaders. The goal is to complete a more rounded feature set before jumping into the deep end of shaders.
+## Document existing code with Doxygen  
+## Reintegrate the Nidavellir project.  
+### Find the console's vertical wrapping bug
+### Refactor the text2d placement functionality
+### Improve command line functionality
+#### Add command history
+#### Add auto completion for commands
+### Improve scrollable history support
+### Add support for real fonts?  
 
 ==Updates== 
 4/30/2017:
