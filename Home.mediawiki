@@ -25,6 +25,7 @@ Updated 4/30/2017:
 ==Updates== 
 7/5/2020:
 * Begin complete reassessment of the project
+* Setup documentation
 
 4/30/2017:
 * Warm reboot of project.  Main focus has been to separate functionality into different DLL's and to expose abstract interfaces that can hide implementation details, like OpenGL.  Still mostly broken.
